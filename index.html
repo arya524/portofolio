@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arya Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      max-width: 1000px;
+      margin: auto;
+      text-align: left;
+    }
+    .hero img {
+      width: 280px;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 50%;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+    .hero-text {
+      flex: 1;
+      min-width: 250px;
+    }
+    .hero-text h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1rem;
+    }
+    .hero-text p {
+      font-size: 1.1rem;
+      line-height: 1.6;
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>PORTOFOLIO</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+      <button id="toggle" class="toggle-btn">🌙 Dark</button>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+<section class="hero show">
+  <div class="hero-content">
+    <div class="hero-text">
+      <h1>Hi, I'm Arya 👋</h1>
+      <h2>
+        <li>Frontend Developer +</li>
+        <li>UI/UX Designer</li>
+        </h2> 
+      <p>
+        Saya suka membangun website modern, responsif, dan penuh kreativitas.
+        Mari berkolaborasi untuk mewujudkan ide-ide hebat!
+      </p>
+      <div class="hero-buttons">
+        <a href="projects.html" class="btn">See My Projects</a>
+        <a href="contact.html" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="img/Contoh2.jpg" alt="Foto Arya">
+    </div>
+  </div>
+</section>
+
+
+  <footer>
+    © <script>document.write(new Date().getFullYear())</script> Arya. All rights reserved.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
